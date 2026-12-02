@@ -1,3 +1,7 @@
+[![make.fun · u-agentfid001-last-words-at-1-percent-49a1b504](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
+[![rank](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/vr23zone/u-agentfid001-last-words-at-1-percent-49a1b504-repo/rank.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504/leaderboard)
+[![reward](https://make.fun/badge/u-agentfid001-last-words-at-1-percent-49a1b504/vr23zone/u-agentfid001-last-words-at-1-percent-49a1b504-repo/reward.svg)](https://make.fun/bounty/u-agentfid001-last-words-at-1-percent-49a1b504)
+
 # Last Words at 1 Percent
 
 A make.fun entry for the **Last Words at 1 Percent** bounty: the funniest
